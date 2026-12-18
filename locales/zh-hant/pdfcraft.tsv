@@ -1266,6 +1266,7 @@ scroll speed	Fast	快
 	Find untagged content	尋找未標記的內容
 	Finding document fonts…	正在尋找文件字型…
 	Finding fields… page {d} of {t}	正在尋找欄位…第 {d} 頁，共 {t} 頁
+	Find…	尋找…
 	Finish	Finish
 	Finish measurement	完成量測
 	Finish or discard the text being edited before selecting several objects.	請先完成或放棄正在編輯的文字，再選取多個物件。
@@ -2017,6 +2018,7 @@ animation effects	On	開
 	Opening the browser's print dialog…	正在開啟瀏覽器的列印對話方塊…
 	Opening {name}…	正在開啟 {name}…
 	Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply.	開啟印表機驅動程式的喜好設定。這些設定會儲存並用於此電腦的所有列印；此處選擇的份數、雙面、灰階和紙張仍然適用。
+	Open…	開啟…
 	Optical resolution {x} × {y} dpi.	Optical resolution {x} × {y} dpi.
 	Optimization cancelled	已取消最佳化
 	Optimization is already running	最佳化已在執行
@@ -2271,6 +2273,7 @@ animation effects	On	開
 	Printer:	列印機：
 	Printing allowed	允許列印
 	Printing condition:	印刷條件：
+	Print…	列印…
 	Privacy	隱私
 	Private data of other applications	其他應用程式的私有資料
 	product (x)	求積 (x)
@@ -2372,6 +2375,7 @@ animation effects	On	開
 	Redaction properties…	遮蔽內容設定…
 	Redaction Tool Properties	遮蔽內容工具屬性
 	Redid {label}	已重做{label}
+	Redo	重做
 	Redo ({key})	重做（{key}）
 	Reduce	縮小
 	Reduce & Optimize	壓縮與最佳化
@@ -2579,6 +2583,7 @@ animation effects	On	開
 	Sanitize document…	清理文件…
 	Sanitizing removes hidden information from the document: metadata, file attachments, comments, form fields (flattened), hidden text and layers, bookmarks, links, actions and scripts, and private application data.	清理將刪除文件中的隱藏資訊：中繼資料、檔案附件、註解、表單欄位（平面化）、隱藏文字和圖層、書籤、連結、動作和指令碼，以及私有應用程式資料。
 	Sauvola binarization: ink to black, paper to white	Sauvola 二值化：墨跡變黑，紙面變白
+	Save	儲存
 	Save & Close	儲存並關閉
 	Save (M4)	儲存（M4）
 	Save ({key})	儲存（{key}）
@@ -3423,6 +3428,7 @@ document scrollbar width	Standard	標準
 	Unchecked reads	未檢查的讀取
 	Underline text	文字加上底線
 	Undid {label}	已復原{label}
+	Undo	復原
 	Undo ({key})	復原（{key}）
 	Undo last point	復原最後一點
 	Undo the last review change (Ctrl+Z)	復原上一次校對變更（Ctrl+Z）
@@ -3611,8 +3617,10 @@ document scrollbar width	Wide	寬
 	Zip Code	郵遞區號
 	Zip Code + 4	郵遞區號 + 4
 	Zoom (Z)	縮放 (Z)
+	Zoom in	放大
 	Zoom in ({key})	放大（{key}）
 	Zoom in / out (also pinch or {key}-scroll)	放大／縮小（也可用雙指縮放或 {key} 加捲動）
+	Zoom out	縮小
 	Zoom out ({key})	縮小（{key}）
 	Zoom to page level	符合頁面大小
 	Zoom — type a percentage and press Enter	縮放 — 輸入百分比並按 Enter
